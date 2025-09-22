@@ -1,0 +1,32 @@
+{
+  "name": "saas-review-scraper",
+  "version": "1.0.0",
+  "description": "A Node.js script to scrape SaaS product reviews from multiple platforms (G2, Capterra, Trustpilot)",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "review-scraper": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "scraping",
+    "reviews",
+    "saas",
+    "g2",
+    "capterra",
+    "trustpilot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "1.0.0-rc.10",
+    "yargs": "^17.7.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

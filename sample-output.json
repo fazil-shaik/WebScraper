@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Excellent communication platform for remote teams",
+    "review": "We've been using Slack for over 2 years now and it has completely transformed how our remote team communicates. The channel organization is intuitive, file sharing is seamless, and the integration with other tools like Google Drive and Trello makes our workflow much more efficient. The search functionality is particularly impressive - I can find any conversation or file from months ago in seconds. The mobile app works great too, so I can stay connected even when I'm away from my desk. Highly recommended for any team looking to improve their communication.",
+    "date": "2024-03-15",
+    "reviewer": "Sarah M.",
+    "rating": 4.5,
+    "source": "g2",
+    "sourceUrl": "https://www.g2.com/products/slack/reviews",
+    "verifiedReviewer": true,
+    "companySize": "51-200 employees",
+    "userRole": "Project Manager",
+    "helpfulVotes": 12,
+    "scrapedAt": "2024-01-20T10:30:00.000Z"
+  },
+  {
+    "title": "Good but can be overwhelming",
+    "review": "Slack is a solid communication tool with lots of features. However, it can become quite noisy with too many channels and notifications. The threading feature helps but sometimes conversations get lost. The pricing is reasonable for small teams but can get expensive as you scale. Overall, it's a good product but requires some discipline to use effectively.",
+    "date": "2024-02-28",
+    "reviewer": "Mike R.",
+    "rating": 3.5,
+    "source": "g2",
+    "sourceUrl": "https://www.g2.com/products/slack/reviews",
+    "verifiedReviewer": true,
+    "companySize": "11-50 employees",
+    "userRole": "IT Director",
+    "helpfulVotes": 8,
+    "scrapedAt": "2024-01-20T10:30:00.000Z"
+  },
+  {
+    "title": "Great for team collaboration",
+    "review": "Slack has been instrumental in keeping our distributed team connected. The ability to create different channels for different projects helps keep conversations organized. The video calling feature works well for quick check-ins, though we still use Zoom for larger meetings. The app integrations are fantastic - we have our GitHub, Jira, and monitoring alerts all flowing into relevant channels. Setup was easy and the learning curve is minimal.",
+    "date": "2024-01-10",
+    "reviewer": "Jennifer L.",
+    "rating": 4.0,
+    "source": "capterra",
+    "sourceUrl": "https://www.capterra.com/team-collaboration-software/slack/reviews",
+    "userRole": "Software Developer",
+    "companySize": "11-50 employees",
+    "scrapedAt": "2024-01-20T10:30:00.000Z"
+  },
+  {
+    "title": "Reliable business communication",
+    "review": "We switched to Slack from email for internal communication and haven't looked back. The platform is reliable, rarely has downtime, and the customer support is responsive when needed. The enterprise features like data loss prevention and compliance tools give us confidence in using it for sensitive business discussions. The only downside is that it can be addictive - people tend to over-communicate sometimes!",
+    "date": "2024-04-02",
+    "reviewer": "David K.",
+    "rating": 4.5,
+    "source": "trustpilot",
+    "sourceUrl": "https://www.trustpilot.com/review/slack.com",
+    "verifiedPurchase": true,
+    "companyResponse": false,
+    "scrapedAt": "2024-01-20T10:30:00.000Z"
+  },
+  {
+    "title": "Mixed experience with Slack",
+    "review": "Slack works well for basic team communication, but we've had some issues with message delivery delays during peak hours. The interface is clean and user-friendly, but the notification system needs work - it's either too much or too little. The free tier is quite limited, so you'll need to upgrade pretty quickly for any serious business use. Customer service could be more responsive.",
+    "date": "2024-01-25",
+    "reviewer": "Amanda T.",
+    "rating": 3.0,
+    "source": "trustpilot",
+    "sourceUrl": "https://www.trustpilot.com/review/slack.com",
+    "verifiedPurchase": true,
+    "companyResponse": true,
+    "scrapedAt": "2024-01-20T10:30:00.000Z"
+  }
+]
